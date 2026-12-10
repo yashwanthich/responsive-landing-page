@@ -1,5 +1,5 @@
 * { margin: 0; padding: 0; box-sizing: border-box; }
-body { font-family: Arial, sans-serif; line-height: 1.6; color: #222; }
+body { font-family: Arial, sans-serif; line-height: 1.6; color: #222; background: #fff; }
 a { text-decoration: none; }
 
 /* Header (Flexbox) */
@@ -49,14 +49,26 @@ a { text-decoration: none; }
   grid-template-columns: repeat(3, 1fr);
   gap: 24px;
   padding: 60px 40px;
+  background: #fff;
 }
 .card {
   padding: 24px;
   border-radius: 10px;
   background: #f4f4f9;
+  color: #222;
   text-align: center;
   box-shadow: 0 2px 8px rgba(0,0,0,.1);
 }
+.card h3 { color: #6c5ce7; margin-bottom: 8px; }
+
+/* About */
+.about {
+  padding: 60px 40px;
+  text-align: center;
+  background: #f4f4f9;
+  color: #222;
+}
+.about h2 { margin-bottom: 10px; }
 
 /* Footer */
 .footer {
@@ -82,4 +94,5 @@ a { text-decoration: none; }
   .menu-toggle:checked ~ .nav { display: flex; }
   .hero h1 { font-size: 2rem; }
   .features { grid-template-columns: 1fr; padding: 40px 20px; }
+  .about { padding: 40px 20px; }
 }
